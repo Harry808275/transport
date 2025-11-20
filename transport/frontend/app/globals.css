@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  --primary: 221 81% 55%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 221 56% 85%;
+  --secondary-foreground: 222 47% 11%;
+  --muted: 215 32% 92%;
+  --muted-foreground: 215 16% 36%;
+  --accent: 158 64% 45%;
+  --accent-foreground: 210 40% 98%;
+  --border: 214 32% 88%;
+  --input: 214 32% 88%;
+  --ring: 221 81% 55%;
+  --radius: 0.75rem;
+}
+
+body {
+  @apply bg-background text-foreground;
+}
+
+.driver-gradient {
+  background-image: radial-gradient(circle at top, rgba(37, 99, 235, 0.25), transparent 45%),
+    radial-gradient(circle at 30% 120%, rgba(16, 185, 129, 0.3), transparent 40%),
+    linear-gradient(135deg, #f0f4ff, #f8fafc);
+}
+
+.driver-card {
+  @apply border border-slate-200 bg-white/90 shadow-sm backdrop-blur;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground shadow hover:bg-primary/90 transition;
+}
+
+.input {
+  @apply w-full rounded-md border border-border bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary/30;
+}
+
+/* Leaflet marker styling */
+.bus-marker-container,
+.stop-marker-container {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+}
+
+.leaflet-container {
+  font-family: inherit;
+}
